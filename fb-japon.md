@@ -1,12 +1,12 @@
 # Posts Facebook sauvegardés - Japon
 
-Export du 2026-12-11 à 05:57, heure de Toronto
+Export du 2026-12-12 à 05:57, heure de Toronto
 
 Source : Facebook, collections Japon et Japon - Favoris.
 
 ## Japon (23)
 
-- [Imagine traveling all the way to Tokyo only to find that the attraction you've been dreaming of visiting is already full](https://facebook.com/61557279895722/posts/pfbid02VQtA1ySk2zLeNpKtjsd64cfNo84Sg1yD56Bzd9ceFhZHVcpUyVVMukbtHNGHSLBfl/) - sauvegardé le 2026-12-11
+- [Imagine traveling all the way to Tokyo only to find that the attraction you've been dreaming of visiting is already full](https://facebook.com/61557279895722/posts/pfbid0RsEy6opPBbyCW7gBKJxWFVT6yxTwHsTyrjdd8DQg39MgCz8mgVyQXQJxZTE63UGHl/) - sauvegardé le 2026-12-11
 - [Bonjour à tous,](https://facebook.com/groups/1772994196839033/permalink/2393666078105172/) - sauvegardé le 2026-11-27
 - [Bonjour je pars en octobre 2027](https://facebook.com/groups/1772994196839033/permalink/2381850085953438/) - sauvegardé le 2026-11-21
 - [Bonsoir. Voici notre programme et mes avis à la fin de nos 3 semaines au Japon.](https://facebook.com/groups/1750160388617988/permalink/4370571993243468/) - sauvegardé le 2026-11-21
@@ -22,7 +22,7 @@ Source : Facebook, collections Japon et Japon - Favoris.
 - [Retour Japon oct 2026](https://facebook.com/groups/1772994196839033/permalink/2370249043780209/) - sauvegardé le 2026-11-07
 - [🇯🇵🏯 Japon en famille – 10 jours pendant les vacances de la Toussaint](https://facebook.com/groups/744239894439424/permalink/1464440439086029/) - sauvegardé le 2026-11-07
 - [🇯🇵 NOTRE PREMIER VOYAGE AU JAPON : 19 JOURS EN FAMILLE ! ❤️](https://facebook.com/groups/213969156634792/permalink/1893487628682928/) - sauvegardé le 2026-11-04
-- [Tokyo is huge! Choose the wrong hotel, and you could spend more time walking than exploring 😓 These 10 well-located hote](https://facebook.com/61557279895722/posts/pfbid02tzCAjNj5DqG6aPhhKtJuGEvAZWmKQ9wAcWWzGjLUMZxkxKv8x8cmm6qFnrvQQYgSl/) - sauvegardé le 2026-11-03
+- [Tokyo is huge! Choose the wrong hotel, and you could spend more time walking than exploring 😓 These 10 well-located hote](https://facebook.com/61557279895722/posts/pfbid0qSYypD6iNe6gkMwmGmVuPUytrRk1NUv6pYLzLxdo3tcZHXMzL5cq5ae84f9HXjBhl/) - sauvegardé le 2026-11-03
 - [Budget Japon pour 3 personnes : mon itinéraire et budget perso](https://facebook.com/groups/744239894439424/permalink/1460886292774777/) - sauvegardé le 2026-11-03
 - [Tokyo - Kyoto - Alpes japonaises - Mont Fuji](https://facebook.com/groups/1750160388617988/permalink/4338664233100911/) - sauvegardé le 2026-11-01
 - [Bonjour,](https://facebook.com/groups/1750160388617988/permalink/4346097582357576/) - sauvegardé le 2026-11-01
