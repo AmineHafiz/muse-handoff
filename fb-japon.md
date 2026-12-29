@@ -1,11 +1,26 @@
 # Posts Facebook sauvegardés - Japon
 
-Export du 2026-12-29 à 05:57, heure de Toronto
+Export du 2026-12-29 à 06:55, heure de Toronto
 
 Source : Facebook, collections Japon et Japon - Favoris.
 
-## Japon (24)
+## Japon (39)
 
+- [Bonjour,](https://facebook.com/groups/1506147689693478/permalink/3952958151679074/) - sauvegardé le 2026-12-29
+- [Hello, petit retour sur notre voyage au Japon du 5 au 19 Août. Nous avons fait Tokyo 6 jours, Osaka 5 jours puis à nouve](https://facebook.com/groups/1506147689693478/permalink/4090478527927035/) - sauvegardé le 2026-12-29
+- [Bonjour :)](https://facebook.com/groups/1506147689693478/permalink/4003779579930264/) - sauvegardé le 2026-12-29
+- [🇯🇵 Avis sur mon programme de 13 jours Osaka / Kyoto / Kansai 🇯🇵](https://facebook.com/groups/1506147689693478/permalink/4099600480348173/) - sauvegardé le 2026-12-29
+- [Bonjour ,](https://facebook.com/groups/1506147689693478/permalink/3925228871118669/) - sauvegardé le 2026-12-29
+- [Bonjour a tous j’ai pour projet de rêve avec mon frère de partir découvrir le Japon nous avons sélectionné ces dates et](https://facebook.com/groups/1506147689693478/permalink/4114330465541841/) - sauvegardé le 2026-12-29
+- [Quels sont les objets typiquement japonais que l'on peut rapporter?](https://facebook.com/groups/1506147689693478/permalink/3900655036909386/) - sauvegardé le 2026-12-29
+- [Dans quel quartier de Tokyo vous me suggérez de demeurer pour 6 nuits 2 adultes avec 4 ados. Ils ne trippent pas sur les](https://facebook.com/groups/1506147689693478/permalink/4202989326675954/) - sauvegardé le 2026-12-29
+- [Bonjour,](https://facebook.com/groups/1506147689693478/permalink/4224800971161456/) - sauvegardé le 2026-12-29
+- [Bonjour à tous ! 😊](https://facebook.com/groups/1506147689693478/permalink/4216631201978433/) - sauvegardé le 2026-12-29
+- [Bonjour,](https://facebook.com/groups/1506147689693478/permalink/4228794794095407/) - sauvegardé le 2026-12-29
+- [Hakone - onsen - mère fils (11 ans).](https://facebook.com/groups/1772994196839033/permalink/2427807121357734/) - sauvegardé le 2026-12-29
+- [Universal studio et pass?](https://facebook.com/groups/1772994196839033/permalink/2427698954701884/) - sauvegardé le 2026-12-29
+- [Bonjour à tous, nous aimerions avoir vos retours concernant notre itinéraire🙏](https://facebook.com/groups/1772994196839033/permalink/2424787638326349/) - sauvegardé le 2026-12-29
+- [Bonjour, je viens de rejoindre joindre ce groupe car je pars en avril au Japon avec mon mari et mes 3 ados (3 garçons de](https://facebook.com/groups/1772994196839033/permalink/2429767737828339/) - sauvegardé le 2026-12-29
 - [Combien de jours prévoiriez-vous pour un premier voyage au Japon ?](https://facebook.com/100063965148678/posts/pfbid02u6kp9BMy548QNxVr7Vk2ZZk7p8CiGiR8rfBB4pBKC4XMiZftMbyV8TYSjNNmNt75l/) - sauvegardé le 2026-12-26
 - [Bonjour à tous,](https://facebook.com/groups/1772994196839033/permalink/2414904229314690/) - sauvegardé le 2026-12-20
 - [Imagine traveling all the way to Tokyo only to find that the attraction you've been dreaming of visiting is already full](https://facebook.com/61557279895722/posts/pfbid02VmKDcHHuwxzMhfLqjYtvXhZW6KBTczqW1gRGHsPfUy36NFCRJMCTudpqa9FGEfgQl/) - sauvegardé le 2026-12-11
@@ -31,8 +46,12 @@ Source : Facebook, collections Japon et Japon - Favoris.
 - [Petit retour tout frais sur notre voyage en Japon du 18 au 31 octobre (12 jours effectifs sur place hors vols).](https://facebook.com/groups/213969156634792/permalink/1891268795571478/) - sauvegardé le 2026-11-01
 - [Bonjour, première ébauche de mon programme pour septembre 2027 sûrement plein de choses qui ne vont pas 😂,](https://facebook.com/groups/1772994196839033/permalink/2357587648379682/) - sauvegardé le 2026-10-25
 
-## Japon - Favoris (12)
+## Japon - Favoris (16)
 
+- [(JAPON itinéraire détaillé)](https://facebook.com/groups/1506147689693478/permalink/3932954120346144/) - sauvegardé le 2026-12-29
+- [Bonjour à tous](https://facebook.com/groups/1506147689693478/permalink/4217579381883615/) - sauvegardé le 2026-12-29
+- [Bonjour](https://facebook.com/groups/1506147689693478/permalink/4199390230369197/) - sauvegardé le 2026-12-29
+- [Je prépare un voyage de 15 jours début 2028, je suis en début d'organisation. Pouvez vous me conseiller en ce qui concer](https://facebook.com/groups/1506147689693478/permalink/4212929535681933/) - sauvegardé le 2026-12-29
 - [Bonjour 👋,](https://facebook.com/groups/1772994196839033/permalink/2397138231091290/) - sauvegardé le 2026-12-02
 - [PAS DE TRAJET CHATGPT](https://facebook.com/groups/1772994196839033/permalink/2385362365602210/) - sauvegardé le 2026-11-23
 - [Bonjour, des Airbnb à me recommander sur Kyoto et Tokyo ? Merci 😉](https://facebook.com/groups/1772994196839033/permalink/2388177898653990/) - sauvegardé le 2026-11-22
