@@ -1,6 +1,6 @@
 # Posts Facebook sauvegardés - Japon
 
-Export du 2026-12-31 à 05:57, heure de Toronto
+Export du 2027-01-01 à 05:57, heure de Toronto
 
 Source : Facebook, collections Japon et Japon - Favoris.
 
@@ -21,9 +21,9 @@ Source : Facebook, collections Japon et Japon - Favoris.
 - [Universal studio et pass?](https://facebook.com/groups/1772994196839033/permalink/2427698954701884/) - sauvegardé le 2026-12-29
 - [Bonjour à tous, nous aimerions avoir vos retours concernant notre itinéraire🙏](https://facebook.com/groups/1772994196839033/permalink/2424787638326349/) - sauvegardé le 2026-12-29
 - [Bonjour, je viens de rejoindre joindre ce groupe car je pars en avril au Japon avec mon mari et mes 3 ados (3 garçons de](https://facebook.com/groups/1772994196839033/permalink/2429767737828339/) - sauvegardé le 2026-12-29
-- [Combien de jours prévoiriez-vous pour un premier voyage au Japon ?](https://facebook.com/100063965148678/posts/pfbid02tvbor36EFZwrbJJx3e4RQMUYqNgdE9K8E9hsg5XDxFWKH9tLvWvBFFVfMLs158kSl/) - sauvegardé le 2026-12-26
+- [Combien de jours prévoiriez-vous pour un premier voyage au Japon ?](https://facebook.com/100063965148678/posts/pfbid0qNxcvsTsQRXMKmUzFPGp3StDVqW1Ei7GiccE3pnHqXt5tyZm1FFvaDmYc8kMs6nkl/) - sauvegardé le 2026-12-26
 - [Bonjour à tous,](https://facebook.com/groups/1772994196839033/permalink/2414904229314690/) - sauvegardé le 2026-12-20
-- [Imagine traveling all the way to Tokyo only to find that the attraction you've been dreaming of visiting is already full](https://facebook.com/61557279895722/posts/pfbid02VbADK92B8Mt94YKWw11xU8CBy4cMap6iKLekDc1GSCWjHfTz4Hm9oDTTtHQ52cDVl/) - sauvegardé le 2026-12-11
+- [Imagine traveling all the way to Tokyo only to find that the attraction you've been dreaming of visiting is already full](https://facebook.com/61557279895722/posts/pfbid0S3X2PyPpH8v7SKBm4wpLmz5kt5ev28oFu5gA9xpKxVxdn9vu5a2Lm8fCnxytbK5Nl/) - sauvegardé le 2026-12-11
 - [Bonjour à tous,](https://facebook.com/groups/1772994196839033/permalink/2393666078105172/) - sauvegardé le 2026-11-27
 - [Bonjour je pars en octobre 2027](https://facebook.com/groups/1772994196839033/permalink/2381850085953438/) - sauvegardé le 2026-11-21
 - [Bonjour pourriez vous me renseigner sur une esim la mieux adaptée au Japon ? Merci](https://facebook.com/groups/1772994196839033/permalink/2386028018868978/) - sauvegardé le 2026-11-21
@@ -38,7 +38,7 @@ Source : Facebook, collections Japon et Japon - Favoris.
 - [Retour Japon oct 2026](https://facebook.com/groups/1772994196839033/permalink/2370249043780209/) - sauvegardé le 2026-11-07
 - [🇯🇵🏯 Japon en famille – 10 jours pendant les vacances de la Toussaint](https://facebook.com/groups/744239894439424/permalink/1464440439086029/) - sauvegardé le 2026-11-07
 - [🇯🇵 NOTRE PREMIER VOYAGE AU JAPON : 19 JOURS EN FAMILLE ! ❤️](https://facebook.com/groups/213969156634792/permalink/1893487628682928/) - sauvegardé le 2026-11-04
-- [Tokyo is huge! Choose the wrong hotel, and you could spend more time walking than exploring 😓 These 10 well-located hote](https://facebook.com/61557279895722/posts/pfbid02uAUE2YJWKFcePXoSWpocniTC45sNzdK1vakcHMzADzxokcahSeUjbKSmF7oTsXPMl/) - sauvegardé le 2026-11-03
+- [Tokyo is huge! Choose the wrong hotel, and you could spend more time walking than exploring 😓 These 10 well-located hote](https://facebook.com/61557279895722/posts/pfbid0qcq37Ng9TzGGtg4fAbChGMQj1TbnsPVVTWJ6UTk8igRZQabRpfFjdisER56CsGLQl/) - sauvegardé le 2026-11-03
 - [Budget Japon pour 3 personnes : mon itinéraire et budget perso](https://facebook.com/groups/744239894439424/permalink/1460886292774777/) - sauvegardé le 2026-11-03
 - [Tokyo - Kyoto - Alpes japonaises - Mont Fuji](https://facebook.com/groups/1750160388617988/permalink/4338664233100911/) - sauvegardé le 2026-11-01
 - [Bonjour,](https://facebook.com/groups/1750160388617988/permalink/4346097582357576/) - sauvegardé le 2026-11-01
